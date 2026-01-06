@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog de Notícias</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+  <header>
+    <h1>Blog de Notícias</h1>
+  </header>
+
+  <main>
+    <!-- Formulário de cadastro de post -->
+    <section class="form-section">
+      <h2>Cadastrar Novo Post</h2>
+      <form id="postForm">
+        <input type="hidden" id="postId">
+        <input type="text" id="titulo" placeholder="Título do post" required>
+        <input type="text" id="autor" placeholder="Autor" required>
+        <input type="text" id="categoria" placeholder="Categoria" required>
+        <textarea id="conteudo" placeholder="Conteúdo do post" rows="5" required></textarea>
+        <button type="submit">Cadastrar Post</button>
+        <button id="btnCancelar">Cancelar</button>
+      </form>
+    </section>
+
+    <!-- Lista de posts -->
+    <section class="posts-section">
+      <h2>Posts Recentes</h2>
+
+      <div id="postsList">
+
+
+
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Blog de Notícias</p>
+  </footer>
+
+</body>
+
+</html>

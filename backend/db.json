@@ -1,0 +1,88 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "titulo": "Dicas de Saúde e Bem-estar",
+      "autor": "Mariana Costa",
+      "categoria": "Saúde",
+      "conteudo": "Aprenda hábitos simples para manter uma vida saudável e equilibrada todos os dias."
+    },
+    {
+      "id": "2",
+      "titulo": "Novidades na Tecnologia",
+      "autor": "Lucas Silva",
+      "categoria": "Tecnologia",
+      "conteudo": "Confira as últimas tendências e inovações do mundo da tecnologia."
+    },
+    {
+      "id": "3",
+      "titulo": "Resultados do Futebol",
+      "autor": "Ana Pereira",
+      "categoria": "Esportes",
+      "conteudo": "O campeonato nacional trouxe resultados surpreendentes nesta semana."
+    },
+    {
+      "id": "4",
+      "titulo": "Receitas Rápidas e Fáceis",
+      "autor": "Carlos Souza",
+      "categoria": "Culinária",
+      "conteudo": "Aprenda receitas simples para o dia a dia sem complicação."
+    },
+    {
+      "id": "5",
+      "titulo": "Viagem pelo Mundo",
+      "autor": "Fernanda Lima",
+      "categoria": "Viagem",
+      "conteudo": "Descubra destinos incríveis e dicas de viagem para suas férias."
+    },
+    {
+      "id": "6",
+      "titulo": "Mercado Financeiro Hoje",
+      "autor": "Bruno Mendes",
+      "categoria": "Economia",
+      "conteudo": "Análise das tendências do mercado financeiro e investimentos."
+    },
+    {
+      "id": "7",
+      "titulo": "Cinema e Lançamentos",
+      "autor": "Patrícia Rocha",
+      "categoria": "Entretenimento",
+      "conteudo": "Fique por dentro dos lançamentos de filmes e séries desta semana."
+    },
+    {
+      "id": "8",
+      "titulo": "Fotografia Criativa",
+      "autor": "Renato Alves",
+      "categoria": "Arte",
+      "conteudo": "Dicas e técnicas para tirar fotos incríveis com qualquer câmera."
+    },
+    {
+      "id": "9",
+      "titulo": "Mindfulness e Meditação",
+      "autor": "Juliana Martins",
+      "categoria": "Saúde",
+      "conteudo": "Aprenda práticas de meditação para reduzir o estresse e aumentar foco."
+    },
+    {
+      "id": "23c9",
+      "titulo": "Vamos testar",
+      "autor": "Alan",
+      "conteudo": "hdhfdjhdfj",
+      "categoria": "ggsg"
+    },
+    {
+      "id": "0034",
+      "titulo": "teste",
+      "autor": "teste",
+      "conteudo": "teste",
+      "categoria": "teste"
+    },
+    {
+      "id": "793d",
+      "titulo": "Verificação",
+      "autor": "Alan Carlos",
+      "conteudo": "Testando a aplicação do Wesley",
+      "categoria": "Tesde de Software"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<div class="post" data-id="1">
+          <img
+            src="https://images.unsplash.com/photo-1517649763962-0c623066013b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+            alt="Imagem de esporte">
+
+          <h3>Ciclismo em Ação</h3>
+
+          <div class="meta">
+            <span>Autor: João Silva</span>
+            <span>Categoria: Esportes</span>
+            <span>Curtidas: <span class="curtidas">0</span></span>
+          </div>
+
+          <p>
+            Pedalar é uma ótima maneira de se exercitar, explorar novos lugares e se divertir ao mesmo tempo.
+          </p>
+
+          <!-- BOTÕES -->
+          <div class="post-actions">
+            <button class="likeBtn">Curtir</button>
+            <button class="editBtn">Editar</button>
+            <button class="deleteBtn">Excluir</button>
+          </div>
+        </div>
